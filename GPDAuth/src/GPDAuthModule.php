@@ -15,8 +15,8 @@ use GPDAuth\Contracts\UserRepositoryInterface;
 use GPDAuth\Graphql\FieldLogout;
 use GPDAuth\Services\AuthSessionService;
 use GPDAuth\Services\UserRepository;
-use GPDAuthJWT\Authentication\SessionAuthenticator;
-use GPDAuthJWT\Contracts\SessionAuthenticatorInterface;
+use GPDAuth\Authentication\SessionAuthenticator;
+use GPDAuth\Contracts\SessionAuthenticatorInterface;
 use GPDCore\Core\AbstractModule;
 
 /**

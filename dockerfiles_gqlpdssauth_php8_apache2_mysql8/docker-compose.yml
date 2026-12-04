@@ -1,4 +1,3 @@
-version: '3.7'
 services:
   gqlpdssauth-mysql:
     container_name: gqlpdssauth-mysql8

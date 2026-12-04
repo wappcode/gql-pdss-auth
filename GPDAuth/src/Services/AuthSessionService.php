@@ -5,7 +5,7 @@ namespace GPDAuth\Services;
 use GPDAuth\Library\InvalidUserException;
 use GPDAuth\Contracts\AuthenticatedUserInterface;
 use GPDAuth\Contracts\UserRepositoryInterface;
-use GPDAuthJWT\Contracts\SessionAuthenticatorInterface;
+use GPDAuth\Contracts\SessionAuthenticatorInterface;
 
 @session_start();
 class AuthSessionService extends AbstractAuthService

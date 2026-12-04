@@ -7,6 +7,7 @@ use GPDAuth\Contracts\UserRepositoryInterface;
 use GPDAuth\Library\NoSignedException;
 use GPDAuthJWT\Contracts\SessionAuthenticatorInterface;
 
+/** @deprecated version 4.0.19 use GPDAuth\Authentication\SessionAuthenticator instead */
 class SessionAuthenticator implements SessionAuthenticatorInterface
 {
 

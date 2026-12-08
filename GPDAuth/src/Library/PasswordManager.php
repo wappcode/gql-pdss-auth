@@ -158,11 +158,11 @@ class PasswordManager
      * Verifica si un hash necesita ser rehaseado (para migración de algoritmos)
      * 
      * @param string $hash
-     * @param HashAlgorithm|string $algorithm
+     * @param HashAlgorithm|string| null $algorithm
      * @param array $options
      * @return bool
      */
-    public static function needsRehash(string $hash, HashAlgorithm|string $algorithm = null, array $options = []): bool
+    public static function needsRehash(string $hash, HashAlgorithm|string|null $algorithm = null, array $options = []): bool
     {
         $algorithm = $algorithm ?? HashAlgorithm::getDefault();
 
@@ -200,7 +200,7 @@ class PasswordManager
      * @return string
      * @deprecated Use Argon2id o Bcrypt que manejan el salt automáticamente
      */
-    public static function createSalt(HashAlgorithm|string $hashAlgorithm = null): string
+    public static function createSalt(HashAlgorithm|string|null $hashAlgorithm = null): string
     {
         $hashAlgorithm = $hashAlgorithm ?? HashAlgorithm::Sha256;
 
